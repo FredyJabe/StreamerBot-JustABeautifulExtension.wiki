@@ -1,4 +1,5 @@
-a\n
+a
+
 r
 rom
 tts
